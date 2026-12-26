@@ -21,8 +21,8 @@ jobs:
           outputs: |
             dist/pacman-contribution-graph.svg
             dist/pacman-contribution-graph-dark.svg?palette=github-dark
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?color_snake=orange&color_dots=%23bfd6f6,%2296bdf5,%23459cf5,%230576f5,%23054996
+            dist/github-snake.svg?color_snake=%23c83232&color_dots=%23f4f4f5,%23dbeafe,%234e7eb3,%2364748b,%23c83232
+            dist/github-snake-dark.svg?color_snake=%23dc5656&color_dots=%2318181b,%2327272a,%234e7eb3,%23a1a1aa,%23c83232
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4

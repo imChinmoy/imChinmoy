@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132" role="img" aria-label="Pull request metrics">
+  <defs>
+    <linearGradient id="m-clay" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1A1A20"/>
+      <stop offset="100%" stop-color="#101014"/>
+    </linearGradient>
+    <linearGradient id="m-rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    </linearGradient>
+    <filter id="m-shadow" x="-6%" y="-10%" width="112%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000000" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+  
+  <g filter="url(#m-shadow)">
+    <rect x="0.0" y="6" width="286.5" height="114" rx="18" fill="url(#m-clay)" stroke="url(#m-rim)" stroke-width="1"/>
+  </g>
+  <line x1="18.0" y1="7" x2="268.5" y2="7" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+  <circle cx="264.5" cy="26" r="3.2" fill="#DC5656"/>
+  <text x="24.0" y="58" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="33" font-weight="600" letter-spacing="-0.9" fill="#FAFAFA">42</text>
+  <text x="24.0" y="84" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#E4E4E7">Total pull requests</text>
+  <text x="24.0" y="103" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#71717A">41 merged · 1 open</text>
+
+  <g filter="url(#m-shadow)">
+    <rect x="304.5" y="6" width="286.5" height="114" rx="18" fill="url(#m-clay)" stroke="url(#m-rim)" stroke-width="1"/>
+  </g>
+  <line x1="322.5" y1="7" x2="573.0" y2="7" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+  <circle cx="569.0" cy="26" r="3.2" fill="#79A6D4"/>
+  <text x="328.5" y="58" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="33" font-weight="600" letter-spacing="-0.9" fill="#FAFAFA">97.6%</text>
+  <text x="328.5" y="84" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#E4E4E7">PR merge rate</text>
+  <text x="328.5" y="103" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#71717A">41 of 42 landed</text>
+
+  <g filter="url(#m-shadow)">
+    <rect x="609.0" y="6" width="286.5" height="114" rx="18" fill="url(#m-clay)" stroke="url(#m-rim)" stroke-width="1"/>
+  </g>
+  <line x1="627.0" y1="7" x2="877.5" y2="7" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+  <circle cx="873.5" cy="26" r="3.2" fill="#E4E4E7"/>
+  <text x="633.0" y="58" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="33" font-weight="600" letter-spacing="-0.9" fill="#FAFAFA">12</text>
+  <text x="633.0" y="84" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#E4E4E7">External PRs</text>
+  <text x="633.0" y="103" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#71717A">11 merged · 6 org repos</text>
+
+  <g filter="url(#m-shadow)">
+    <rect x="913.5" y="6" width="286.5" height="114" rx="18" fill="url(#m-clay)" stroke="url(#m-rim)" stroke-width="1"/>
+  </g>
+  <line x1="931.5" y1="7" x2="1182.0" y2="7" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+  <circle cx="1178.0" cy="26" r="3.2" fill="#E4E4E7"/>
+  <text x="937.5" y="58" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="33" font-weight="600" letter-spacing="-0.9" fill="#FAFAFA">11</text>
+  <text x="937.5" y="84" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#E4E4E7">Repositories via PR</text>
+  <text x="937.5" y="103" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#71717A">career-ops #6418 · +5 triage</text>
+
+</svg>

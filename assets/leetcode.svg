@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="206" viewBox="0 0 580 206" role="img" aria-label="350+ problems solved">
+  <defs>
+    <linearGradient id="lc-clay" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1A1A20"/>
+      <stop offset="100%" stop-color="#101014"/>
+    </linearGradient>
+    <linearGradient id="lc-rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    </linearGradient>
+    <clipPath id="lc-bar">
+      <rect x="28" y="128" width="524" height="6" rx="3"/>
+    </clipPath>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="579" height="205" rx="18" fill="url(#lc-clay)" stroke="url(#lc-rim)" stroke-width="1"/>
+  <line x1="28" y1="1.5" x2="552" y2="1.5" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+
+  <text x="28" y="40" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="500" fill="#E4E4E7">Problem solving</text>
+  <text x="552" y="40" text-anchor="end" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#71717A">leetcode/Itschinmoy · 220</text>
+  <line x1="28" y1="56" x2="552" y2="56" stroke="#222228" stroke-width="1"/>
+
+  <text x="28" y="106" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="42" font-weight="600" letter-spacing="-1.2" fill="#FAFAFA">350+</text>
+  <text x="142" y="106" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" fill="#71717A">solved</text>
+
+  <g font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" text-anchor="end">
+    <text x="394" y="106" fill="#71717A"><tspan fill="#79A6D4" font-weight="500">56</tspan> easy</text>
+    <text x="478" y="106" fill="#71717A"><tspan fill="#E4E4E7" font-weight="500">141</tspan> med</text>
+    <text x="552" y="106" fill="#71717A"><tspan fill="#DC5656" font-weight="600">23</tspan> hard</text>
+  </g>
+
+  <g clip-path="url(#lc-bar)">
+    <rect x="28" y="128" width="524" height="6" fill="#0A0A0D"/>
+    <rect x="28" y="128" width="133.4" height="6" fill="#4E7EB3"/>
+    <rect x="161.4" y="128" width="335.8" height="6" fill="#E4E4E7"/>
+    <rect x="497.2" y="128" width="54.8" height="6" fill="#DC5656"/>
+    <line x1="161.4" y1="128" x2="161.4" y2="134" stroke="#141418" stroke-width="2"/>
+    <line x1="497.2" y1="128" x2="497.2" y2="134" stroke="#141418" stroke-width="2"/>
+  </g>
+
+  <rect x="28" y="152" width="176" height="28" rx="9" fill="#0A0A0D" stroke="#272730" stroke-width="1"/>
+  <text x="116" y="170" text-anchor="middle" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#A1A1AA">100 days badge · 2026</text>
+
+  <rect x="214" y="152" width="170" height="28" rx="9" fill="#0A0A0D" stroke="#272730" stroke-width="1"/>
+  <text x="299" y="170" text-anchor="middle" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#A1A1AA">50 days badge · 2026</text>
+
+  <text x="552" y="170" text-anchor="end" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" fill="#52525B">across platforms</text>
+</svg>
